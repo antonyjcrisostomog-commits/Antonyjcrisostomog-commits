@@ -20,7 +20,22 @@
 
 ###
 
-<p data-importer="text" align="left">Systems Engineering Student | Software Engineer<br><br>Passionate about technology, software development, and problem-solving. Currently expanding my knowledge in programming, software engineering, and game development.<br><br>I am interested in exploring different areas of technology, creating innovative projects, and developing practical solutions through code.<br><br>Technologies & Interests:<br><br>- Programming: Python, C#, C++.<br>- Game Development: Unity.<br>- Development Tools: Visual Studio Code, Git & GitHub.<br>- Areas of Interest: Software Engineering, Game Development, Cybersecurity, and Emerging Technologies.<br><br>I believe that continuous learning, curiosity, and dedication are essential to becoming a better engineer. Always exploring new ideas, improving my skills, and turning concepts into reality through technology. 🚀</p>
+<p data-importer="text" align="left">Systems Engineering | Software Engineer
+
+🚀 Passionate about technology, software development, and problem-solving. Currently expanding my knowledge in programming, software engineering, and game development.
+
+🌎 Interested in exploring different areas of technology, creating innovative projects, and developing practical solutions through code.
+
+🛠️ Technologies & Interests:
+
+- 💡 Programming: Python, C#, C++.
+- 🎮 Game Development: Unity.
+- ⚙️ Development Tools: Visual Studio Code, Git & GitHub.
+- 🔐 Areas of Interest: Software Engineering, Game Development, Cybersecurity, and Emerging Technologies.
+
+📚 I believe that continuous learning, curiosity, and dedication are essential to becoming a better engineer. Always exploring new ideas, improving my skills, and turning concepts into reality through technology.
+
+✨ Learning today. Building tomorrow.</p>
 
 ###
 
